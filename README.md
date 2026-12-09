@@ -1,19 +1,14 @@
 # Hi there, my name is Justin Ramirez  👋
-- 🔭 ___I’m currently working on my bachelors degree in Computer Science @ Georgia State University___ 🐱
-- 🌱 ___I’m currently learning more things than I can fit in my brain; mostly Python, SQL, Terraform and how to be a good Data Engineer___ 🧠
-- 👯 ___I’m looking to collaborate on any open source projects I can contribute towards___
-- 🤔 ___I’m looking for help with learning as much as I can___
+🔭 I’m a Data Engineer @ Gametime. I work on data pipelines and try to make them less of a pain to fix when they break.
 
-# THINGS I'M LEARNING RIGHT NOW
-* ✨**PYTHON**✨
+🌱 I’m still learning more things than I can fit in my brain 🧠
+These days it’s mostly ___Python___, ___SQL___, ___Airflow___, ___dbt___, ___Snowflake___, and ___Terraform___.
 
-* ✨**SQL**✨
+👯 I’m always up for finding an open source project I can contribute to.
 
-* ✨**DATA STUCTURES**✨: ___LINKED LISTS___ , ___TREES___ , ___STACKS___ , ___QUEUES___
+## THINGS I’M TINKERING WITH
 
-* ✨**DATA SCIENCE/ENGINEERING**✨: ___AIRFLOW___ , ___DBT___ , ___DEEPNOTE___ , ___AWS___ , ___SNOWFLAKE___ , ___TERRAFORM___
-
-* ✨**CYBER SECURITY**✨: ___KALI LINUX___ , ___SSH-KEYGEN___ , ___OPENSSL___ , ___JOHN THE RIPPER___
+* ✨ **Data engineering**✨: ___Airflow___, ___dbt___, ___Snowflake___, ___Terraform___
 
 * ✨**Neovim & Lua**✨: [mothership.nvim](https://github.com/ramirez-justin/mothership.nvim)
 
